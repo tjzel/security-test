@@ -1,3 +1,6 @@
 "test":
   - changed-files:
       - any-glob-to-any-file: ["*"]
+"best":
+  - changed-files:
+      - any-glob-to-any-file: ["*"]
