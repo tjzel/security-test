@@ -20,3 +20,5 @@ jobs:
           configuration-path: ".github/labeler.yml"
           repo-token: ${{ secrets.GITHUB_TOKEN }}
           sync-labels: true
+      - name: Echo
+        run: echo "test"
